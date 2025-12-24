@@ -1,0 +1,12 @@
+{
+    "name": "comune-unified",
+    "version": "1.0.0",
+    "description": "Unified package for Comune deployment",
+    "scripts": {
+        "install-all": "npm install --prefix client && npm install --prefix server",
+        "build": "npm run build --prefix client",
+        "start": "NODE_ENV=production npm start --prefix server",
+        "dev-server": "npm run dev --prefix server",
+        "dev-client": "npm run dev --prefix client"
+    }
+}
